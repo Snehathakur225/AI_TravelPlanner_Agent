@@ -1,0 +1,6 @@
+python-dotenv
+langgraph
+langchain-google-genai
+langchain
+streamlit
+email-validator
